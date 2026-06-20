@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Varshini Tangudu | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+/* Navbar */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(15,23,42,0.95);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+.logo{
+    font-size:1.5rem;
+    font-weight:700;
+    color:#38bdf8;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#38bdf8;
+}
+
+/* Hero */
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:0 10%;
+}
+
+.hero-content h1{
+    font-size:4rem;
+}
+
+.hero-content h1 span{
+    color:#38bdf8;
+}
+
+.hero-content p{
+    margin:20px 0;
+    color:#cbd5e1;
+    font-size:1.1rem;
+}
+
+.btn{
+    display:inline-block;
+    background:#38bdf8;
+    color:#0f172a;
+    padding:12px 25px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+/* Sections */
+section{
+    padding:100px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:50px;
+    color:#38bdf8;
+}
+
+/* About */
+.about{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    color:#cbd5e1;
+    line-height:1.8;
+}
+
+/* Skills */
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.skill-card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:12px;
+    text-align:center;
+    transition:.3s;
+}
+
+.skill-card:hover{
+    transform:translateY(-5px);
+}
+
+.skill-card h3{
+    color:#38bdf8;
+}
+
+/* Projects */
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.project-card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-5px);
+}
+
+.project-card h3{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.project-card p{
+    color:#cbd5e1;
+}
+
+/* clickable */
+.project-link{
+    text-decoration:none;
+    color:inherit;
+}
+
+/* Education */
+.timeline{
+    max-width:800px;
+    margin:auto;
+}
+
+.timeline-item{
+    background:#1e293b;
+    padding:20px;
+    margin-bottom:20px;
+    border-left:4px solid #38bdf8;
+    border-radius:10px;
+}
+
+/* Contact */
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+.social-buttons{
+    margin-top:25px;
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.social-buttons a{
+    background:#38bdf8;
+    color:#0f172a;
+    padding:12px 22px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.social-buttons a:hover{
+    transform:translateY(-3px);
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#020617;
+    color:#94a3b8;
+}
+
+/* Scroll Animation */
+.hidden{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all .8s;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* Mobile */
+@media(max-width:768px){
+.hero-content h1{
+    font-size:2.5rem;
+}
+.nav-links{
+    gap:12px;
+    font-size:.9rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Portfolio</div>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Hello, I'm <span>Varshini Tangudu</span></h1>
+        <p>CSE (Data Science) Student | Web Developer | Problem Solver</p>
+        <a href="#projects" class="btn">View Projects</a>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2 class="section-title hidden">About Me</h2>
+    <div class="about hidden">
+        <p>
+            I am a CSE (Data Science) student passionate about Web Development, OOPs, and SQL.
+            I enjoy building real-world projects and continuously improving my technical skills.
+        </p>
+    </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2 class="section-title hidden">Skills</h2>
+    <div class="skills-grid">
+        <div class="skill-card hidden"><h3>HTML</h3></div>
+        <div class="skill-card hidden"><h3>CSS</h3></div>
+        <div class="skill-card hidden"><h3>JavaScript</h3></div>
+        <div class="skill-card hidden"><h3>C++</h3></div>
+        <div class="skill-card hidden"><h3>SQL</h3></div>
+        <div class="skill-card hidden"><h3>GitHub</h3></div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2 class="section-title hidden">Projects</h2>
+
+    <div class="projects-grid">
+
+        <!-- Portfolio -->
+        <a href="#"
+           target="_blank"
+           class="project-link">
+
+        <div class="project-card hidden">
+            <h3>Portfolio Website</h3>
+            <p>Responsive personal portfolio built using HTML, CSS, and JavaScript.</p>
+        </div>
+
+        </a>
+
+        <!-- Student System -->
+        <a href="#"
+           target="_blank"
+           class="project-link">
+
+        <div class="project-card hidden">
+            <h3>Student Management System</h3>
+            <p>Application for managing student records using programming fundamentals.</p>
+        </div>
+
+        </a>
+
+        <!-- Internship -->
+        <a href="#"
+           target="_blank"
+           class="project-link">
+
+        <div class="project-card hidden">
+            <h3>Community Internship Project</h3>
+            <p>Survey and analysis of rural educational conditions.</p>
+        </div>
+
+        </a>
+
+        <!-- ✅ NEW JOKE GENERATOR PROJECT -->
+        <a href="https://varshini36190.github.io/jokegenerator/"
+           target="_blank"
+           class="project-link">
+
+        <div class="project-card hidden">
+            <h3>Humor Generator</h3>
+            <p>
+                A fun web app that generates random jokes on each click using HTML, CSS, and JavaScript.
+            </p>
+        </div>
+
+        </a>
+
+    </div>
+</section>
+
+<!-- Education -->
+<section id="education">
+    <h2 class="section-title hidden">Education</h2>
+
+    <div class="timeline">
+        <div class="timeline-item hidden">
+            <h3>B.Tech - CSE (Data Science)</h3>
+            <p>Aditya Institute of Technology and Management</p>
+        </div>
+
+        <div class="timeline-item hidden">
+            <h3>Intermediate</h3>
+            <p>Sri Chaitanya Junior College</p>
+        </div>
+
+        <div class="timeline-item hidden">
+            <h3>SSC</h3>
+            <p>Sarvani Vidyalayam</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2 class="section-title hidden">Contact</h2>
+
+    <div class="contact hidden">
+        <p>Email: tanguduvarshini@gmail.com</p>
+
+        <div class="social-buttons">
+            <a href="mailto:tanguduvarshini@gmail.com" target="_blank">Email</a>
+            <a href="https://www.linkedin.com/in/varshini-tangudu-8b0874288" target="_blank">LinkedIn</a>
+            <a href="https://github.com/Varshini36190" target="_blank">GitHub</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Varshini Tangudu. All Rights Reserved.
+</footer>
+
+<script>
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add("show");
+        }
+    });
+});
+
+document.querySelectorAll(".hidden").forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
